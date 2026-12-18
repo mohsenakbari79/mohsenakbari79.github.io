@@ -8,7 +8,7 @@ export const en: Content = {
   },
   profile: {
     name: 'Mohsen Akbari',
-    expertise: 'Full-Stack Developer',
+    expertise: 'Full-Stack Developer & Data Engineer',
     phone: 'Phone: +989130330624',
     email: 'Email: malevin2020@gmail.com',
     marital_status: 'Marital Status: Single',
@@ -19,7 +19,7 @@ export const en: Content = {
   about_me: {
     title: 'Professional Summary',
     summary:
-      'Experienced full-stack developer with expertise in Python, Django, and React. Strong foundation in systems programming combined with modern web development practices. Passionate about building scalable applications, optimizing database performance, and implementing efficient solutions across the development stack.',
+      'Full-stack developer with expertise in Python, FastAPI, Django, and React. Experienced in building web platforms, marketing automation systems (EMA), and customer data platforms (CDP), with a strong foundation in systems programming and modern web development. Passionate about building scalable applications and continuously learning new technologies.',
   },
   education: {
     title: 'Education',
@@ -41,23 +41,23 @@ export const en: Content = {
     categories: [
       {
         category: 'Backend',
-        skills: ['Python', 'Django', 'Flask', 'FastAPI'],
+        skills: ['Python', 'Django', 'Flask', 'FastAPI', 'SQLAlchemy'],
       },
       {
         category: 'Frontend',
-        skills: ['React.js'],
+        skills: ['React.js', 'React Flow', 'Chart.js'],
       },
       {
         category: 'Database',
-        skills: ['PostgreSQL', 'Redis', 'SingleStore'],
+        skills: ['PostgreSQL', 'SQL Server', 'ClickHouse', 'Redis', 'SingleStore'],
       },
       {
         category: 'DevOps',
-        skills: ['Docker', 'Nginx'],
+        skills: ['Docker', 'Nginx', 'Keycloak'],
       },
       {
         category: 'Others',
-        skills: ['Celery', 'Kafka', 'Tkinter', 'RabbitMQ'],
+        skills: ['Celery', 'Kafka', 'RabbitMQ', 'Alembic', 'Tkinter'],
       },
     ],
   },
@@ -66,9 +66,22 @@ export const en: Content = {
     tasks_title: 'Key Responsibilities & Achievements',
     jobs: [
       {
+        position: 'Full-Stack Web Developer & Data Engineer',
+        company: 'Entekhab Group',
+        period: '2025/12 - Present',
+        tasks: [
+          'Designed and developed CDP and EMA web platforms using React.js and FastAPI, including the unified customer dashboard, a React Flow-based Workflow Builder, and the Integration API gateway',
+          'Built the Customer Single View with 16 specialized tabs and analytics dashboards for purchase behavior, services, complaints, and web activity using Chart.js',
+          'Developed backend services and REST APIs with FastAPI and SQLAlchemy on SQL Server (CDP) and ClickHouse/PostgreSQL (EMA)',
+          'Implemented asynchronous workflow and campaign execution with Celery and Redis, including scheduling, queue/worker monitoring, and automatic recovery of stuck tasks',
+          'Developed the EMA marketing platform for big-data processing and daily delivery of hundreds of thousands of SMS and notification messages across communication channels',
+          'Designed the Integration API with 13 services, scope-based access control, rate limiting, API catalog, request logging, and Keycloak SSO authentication, and contributed to customer data integration from CRM and Novin sources',
+        ],
+      },
+      {
         position: 'Software Engineer (Data Engineer & Backend)',
         company: 'Anacav',
-        period: '2024/09 - Present',
+        period: '2024/09 - 2025/12',
         tasks: [
           'Architected and maintained Kafka pipelines processing over 10M records daily',
           'Enhanced database architectures for PostgreSQL and SingleStore managing 2B+ stored records',

@@ -8,7 +8,7 @@ export const fa: Content = {
   },
   profile: {
     name: 'محسن اکبری',
-    expertise: 'توسعه‌دهنده فول‌استک',
+    expertise: 'توسعه‌دهنده فول‌استک و مهندس داده',
     phone: 'تلفن همراه: ۰۹۱۳۰۳۳۰۶۲۴',
     email: 'ایمیل: malevin2020@gmail.com',
     marital_status: 'وضعیت تأهل: مجرد',
@@ -19,7 +19,7 @@ export const fa: Content = {
   about_me: {
     title: 'درباره من',
     summary:
-      'برنامه‌نویسی را با C و ++C آغاز کردم که دید خوبی از مفاهیم پایه به من داد. بعدها به پایتون و توسعه وب علاقه مند شدم. حالا به عنوان توسعه‌دهنده فول‌استک با جنگو و ریکت، برنامه‌های کاربردی می‌سازم و همزمان در حال یادگیری چیزهای جدید هستم. معتقدم بهترین راه برای یادگیری، ساختن پروژه‌های واقعی است.',
+      'برنامه‌نویسی را با C و ++C آغاز کردم که دید خوبی از مفاهیم پایه به من داد. بعدها به پایتون و توسعه وب علاقه‌مند شدم. حالا به عنوان توسعه‌دهنده فول‌استک، پلتفرم‌های تحت وب، سامانه‌های مارکتینگ اتوماسیون (EMA) و پلتفرم داده مشتری (CDP) می‌سازم و همزمان در حال یادگیری چیزهای جدید هستم. معتقدم بهترین راه برای یادگیری، ساختن پروژه‌های واقعی است.',
   },
   education: {
     title: 'تحصیلات',
@@ -40,23 +40,23 @@ export const fa: Content = {
     categories: [
       {
         category: 'Backend',
-        skills: ['Python', 'Django', 'Flask', 'FastAPI'],
+        skills: ['Python', 'Django', 'Flask', 'FastAPI', 'SQLAlchemy'],
       },
       {
         category: 'Frontend',
-        skills: ['React.js'],
+        skills: ['React.js', 'React Flow', 'Chart.js'],
       },
       {
         category: 'Database',
-        skills: ['PostgreSQL', 'Redis', 'SingleStore'],
+        skills: ['PostgreSQL', 'SQL Server', 'ClickHouse', 'Redis', 'SingleStore'],
       },
       {
         category: 'DevOps',
-        skills: ['Docker', 'Nginx'],
+        skills: ['Docker', 'Nginx', 'Keycloak'],
       },
       {
         category: 'Others',
-        skills: ['Celery', 'Kafka', 'Tkinter', 'RabbitMQ'],
+        skills: ['Celery', 'Kafka', 'RabbitMQ', 'Alembic', 'Tkinter'],
       },
     ],
   },
@@ -65,9 +65,22 @@ export const fa: Content = {
     tasks_title: 'مسئولیت‌ها و دستاوردهای کلیدی',
     jobs: [
       {
+        position: 'توسعه‌دهنده فول‌استک وب و مهندس داده',
+        company: 'شرکت انتخاب (Entekhab Group)',
+        period: '۱۴۰۴/۱۰ - تاکنون',
+        tasks: [
+          'طراحی و توسعه پلتفرم‌های تحت وب CDP و EMA با React.js و FastAPI؛ شامل داشبورد یکپارچه مشتری، Workflow Builder مبتنی بر React Flow و درگاه Integration API',
+          'پیاده‌سازی نمای یکپارچه مشتری (Customer Single View) با ۱۶ تب تخصصی و داشبوردهای تحلیلی رفتار خرید، خدمات، شکایات و فعالیت وب با Chart.js',
+          'توسعه سرویس‌های بک‌اند و APIهای REST با FastAPI و SQLAlchemy روی SQL Server (CDP) و ClickHouse/PostgreSQL (EMA)',
+          'پیاده‌سازی موتور اجرای ناهمگام گردش‌کارها و کمپین‌ها با Celery و Redis؛ شامل زمان‌بندی، پایش صف و ورکرها و بازیابی خودکار تسک‌های متوقف‌شده',
+          'توسعه سامانه مارکتینگ EMA برای پردازش داده‌های حجیم و ارسال روزانه صدها هزار پیامک و نوتیفیکیشن از طریق کانال‌های ارتباطی',
+          'طراحی Integration API با ۱۳ سرویس، کنترل دسترسی مبتنی بر Scope، Rate Limit، کاتالوگ API، لاگ درخواست‌ها و احراز هویت Keycloak SSO؛ به‌همراه همکاری در یکپارچه‌سازی داده مشتریان CRM و نوین',
+        ],
+      },
+      {
         position: 'مهندس نرم‌افزار (مهندس داده و بک‌اند)',
         company: 'آناکاو',
-        period: '۱۴۰۳/۰۷ - تاکنون',
+        period: '۱۴۰۳/۰۷ - ۱۴۰۴/۱۰',
         tasks: [
           'طراحی و نگهداری خطوط داده‌ی بلادرنگ مبتنی بر Kafka برای پردازش بیش از ۱۰ میلیون رکورد در روز',
           'بهبود معماری پایگاه‌داده در پیاده‌سازی‌های PostgreSQL و SingleStore با قابلیت ذخیره‌سازی بیش از ۲ میلیارد رکورد',
